@@ -2,7 +2,7 @@
   "name": "cli-hello-world-lazy",
   "version": "0.0.0",
   "scripts": {
-    "build": "ng build --configuration production",
+    "build": "node init && ng build --configuration production",
     "e2e": "echo 'No e2e tests specified'",
     "test": "pnpm build && node check-output-for-ngdevmode.js"
   },

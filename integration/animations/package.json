@@ -3,15 +3,15 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build --configuration production",
+    "start": "node init && ng serve",
+    "build": "node init && ng build --configuration production",
     "pretest": "ng version",
     "test": "concurrently \"ng serve --port 4208\" \"jasmine --config=e2e/jasmine.json\" --kill-others --success first",
     "lint": "ng lint"
   },
   "private": true,
   "dependencies": {
-    "@angular/cdk": "22.0.0-next.4",
+    "@angular/cdk": "22.0.0-next.5",
     "@angular/common": "link:./in-existing-linked-by-bazel",
     "@angular/compiler": "link:./in-existing-linked-by-bazel",
     "@angular/core": "link:./in-existing-linked-by-bazel",

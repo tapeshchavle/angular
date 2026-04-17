@@ -392,7 +392,7 @@
   "main": "../dist/bin/vscode-ng-language-service/client/src/extension.js",
   "scripts": {
     "vsce": "vsce",
-    "build:syntaxes": "bazel run //vscode-ng-language-service/syntaxes:syntaxes",
+    "build:syntaxes": "node init && bazel run //vscode-ng-language-service/syntaxes:syntaxes",
     "watch": "ibazel build //vscode-ng-language-service/client/src //vscode-ng-language-service/server/src",
     "package": "bazel build //vscode-ng-language-service:development_package --config=release",
     "test": "bazel test --test_tag_filters=unit_test //vscode-ng-language-service/...",
